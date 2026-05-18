@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Ruleta</title>
+ <link rel="stylesheet" href="ruleta.css">
+
+</head>
+
+<body>
+
+<h1>🎡 Ruleta Jocs Random🎡</h1>
+
+<div class="contenedor">
+    <div class="puntero"></div>
+    <div class="ruleta" id="ruleta">
+
+        <div class="numero n1">cadires</div>
+        <div class="numero n2">araña</div>
+        <div class="numero n3">just dance</div>
+        <div class="numero n4">mimica</div>
+        <div class="numero n5">lobo</div>
+        <div class="numero n6">impostor</div>
+        <div class="numero n7">karaoke grupal</div>
+        <div class="numero n8">2 veritats 1 mentira</div>
+        <div class="numero n9">pistolero</div>
+        <div class="numero n10">tazas</div>
+        <div class="numero n11">monkey banana</div>
+        <div class="numero n12">acrosport</div>
+        <div class="numero n13">claus</div>
+        <div class="numero n14">fet i amagat</div>
+        <div class="numero n15">mata conills</div>
+        <div class="numero n16">perruques</div>
+        <div class="numero n17">muro</div>
+        <div class="numero n18">director de orquesta</div>
+        <div class="numero n19">que prefereixes</div>
+        <div class="numero n20">els enamoirats</div>
+
+    </div>
+</div>
+
+<button onclick="girar()">GIRAR</button>
+
+
+
+<script>
+
+let ruleta = document.getElementById("ruleta");
+let resultado = document.getElementById("resultado");
+
+let rotacion = 0;
+let sectores = 20;
+let grados = 360 / sectores;
+
+function girar(){
+
+    let ganador = Math.floor(Math.random() * sectores);
+
+    let giroFinal = 360 - (ganador * grados) - (grados / 2);
+
+    rotacion += 360 * 5 + giroFinal;
+
+    ruleta.style.transform = `rotate(${rotacion}deg)`;
+
+    setTimeout(() => {
+       
+    }, 5000);
+}
+
+</script>
+
+</body>
+</html>
