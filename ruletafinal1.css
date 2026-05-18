@@ -1,0 +1,125 @@
+body{
+    margin:0;
+    height:100vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    background:#1e1e2f;
+    font-family:Arial;
+    color:white;
+}
+
+h1{
+    margin-bottom:20px;
+}
+
+
+.contenedor{
+    position:relative;
+    width:650px;
+    height:650px;
+}
+
+.puntero{
+    position:absolute;
+    top:-25px;
+    left:50%;
+    transform:translateX(-50%);
+    border-left:25px solid transparent;
+    border-right:25px solid transparent;
+    border-top:45px solid gold;
+    z-index:10;
+}
+
+.ruleta{
+    width:100%;
+    height:100%;
+    border-radius:50%;
+    border:10px solid white;
+    position:relative;
+    overflow:hidden;
+
+    transition:transform 5s cubic-bezier(0.17, 0.67, 0.12, 0.99);
+
+    background:conic-gradient(
+        #ff4d4d 0deg 18deg,
+        #4da6ff 18deg 36deg,
+        #66ff66 36deg 54deg,
+        #ffcc66 54deg 72deg,
+        #cc66ff 72deg 90deg,
+        #ff6699 90deg 108deg,
+        #00cccc 108deg 126deg,
+        #ff9933 126deg 144deg,
+        #99ff33 144deg 162deg,
+        #ff3333 162deg 180deg,
+        #3399ff 180deg 198deg,
+        #33cc33 198deg 216deg,
+        #ffcc00 216deg 234deg,
+        #9933ff 234deg 252deg,
+        #ff0066 252deg 270deg,
+        #009999 270deg 288deg,
+        #ff6600 288deg 306deg,
+        #66cc00 306deg 324deg,
+        #cc0000 324deg 342deg,
+        #0066cc 342deg 360deg
+    );
+}
+
+.numero{
+    position:absolute;
+    left:50%;
+    top:50%;
+    width:100px;
+    height:40px;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    font-size:18px;
+    font-weight:bold;
+    color:white;
+    text-shadow:1px 1px 3px black;
+
+    transform-origin:0 0;
+}
+
+/* posición centrada en cada sector */
+.n1  { transform:rotate(0deg)   translate(230px) rotate(0deg); }
+.n2  { transform:rotate(18deg)  translate(230px) rotate(0deg); }
+.n3  { transform:rotate(36deg)  translate(230px) rotate(0deg); }
+.n4  { transform:rotate(54deg)  translate(230px) rotate(0deg); }
+.n5  { transform:rotate(72deg)  translate(230px) rotate(0deg); }
+.n6  { transform:rotate(90deg)  translate(230px) rotate(0deg); }
+.n7  { transform:rotate(108deg) translate(230px) rotate(0deg); }
+.n8  { transform:rotate(126deg) translate(230px) rotate(0deg); }
+.n9  { transform:rotate(144deg) translate(230px) rotate(0deg); }
+.n10 { transform:rotate(162deg) translate(230px) rotate(0deg); }
+.n11 { transform:rotate(180deg) translate(230px) rotate(0deg); }
+.n12 { transform:rotate(198deg) translate(230px) rotate(0deg); }
+.n13 { transform:rotate(216deg) translate(230px) rotate(0deg); }
+.n14 { transform:rotate(234deg) translate(230px) rotate(0deg); }
+.n15 { transform:rotate(252deg) translate(230px) rotate(0deg); }
+.n16 { transform:rotate(270deg) translate(230px) rotate(0deg); }
+.n17 { transform:rotate(288deg) translate(230px) rotate(0deg); }
+.n18 { transform:rotate(306deg) translate(230px) rotate(0deg); }
+.n19 { transform:rotate(324deg) translate(230px) rotate(0deg); }
+.n20 { transform:rotate(342deg) translate(230px) rotate(0deg); }
+
+button{
+    margin-top:30px;
+    padding:15px 30px;
+    font-size:20px;
+    border:none;
+    border-radius:10px;
+    background:gold;
+    cursor:pointer;
+    font-weight:bold;
+}
+
+#resultado{
+    margin-top:20px;
+    font-size:30px;
+    font-weight:bold;
+}
